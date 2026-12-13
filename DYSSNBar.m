@@ -83,7 +83,8 @@ static DYSSNIconItem DYSSNIconItemForBarItem(DYSSNBarItem item) {
         if ([glassClass instancesRespondToSelector:initSel]) {
             NSMethodSignature *sig = [glassClass instanceMethodSignatureForSelector:initSel];
             NSInvocation *inv = [NSInvocation invocationWithMethodSignature:sig];
-            inv.target = [glassClass alloc];
+            id alloced = [glassClass alloc];
+            inv.target = alloced;
             inv.selector = initSel;
             NSInteger style = (mode == DYSSNGlassModeClear) ? 1 : 0; // clear / regular
             [inv setArgument:&style atIndex:2];
