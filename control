@@ -1,0 +1,9 @@
+Package: com.dyssn.tweak
+Name: DY三圣涅
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: DY三圣涅 v1.0 抖音液态玻璃底栏插件（弹丸底栏/拍摄融入弹丸/椭圆Q弹滑动/四套图标样式/全透磨砂玻璃/自定义图片），设置入口在抖音设置页内。
+Maintainer: DY三圣涅
+Author: DY三圣涅
+Section: Tweaks
+Depends: firmware (>= 15.0)
